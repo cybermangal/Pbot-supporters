@@ -1,9 +1,57 @@
 {
   "version": 1,
   "mskDate": "2026-11-29",
-  "updatedAt": "2026-11-29T11:01:12.164Z",
+  "updatedAt": "2026-11-29T19:35:24.389Z",
   "dateBasis": "message-date-msk",
   "combos": [
+    {
+      "bossId": 5,
+      "bossName": "Шайба",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "kneeEar",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 5,
+      "bossName": "Шайба",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes"
+      ]
+    },
     {
       "bossId": 5,
       "bossName": "Шайба",
@@ -19,6 +67,28 @@
         "punchChest",
         "pokeEyes",
         "kickBalls"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "kickBalls",
+        "kneeEar",
+        "knife",
+        "pokeEyes",
+        "knife",
+        "poison",
+        "kneeEar",
+        "gunshot",
+        "punchChest",
+        "kneeEar",
+        "gunshot",
+        "kickBalls",
+        "gunshot",
+        "pokeEyes",
+        "gunshot"
       ]
     },
     {
@@ -62,6 +132,22 @@
         "knife",
         "kickBalls",
         "poison"
+      ]
+    },
+    {
+      "bossId": 10,
+      "bossName": "Циклоп",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "kickBalls",
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar"
       ]
     },
     {
@@ -177,6 +263,57 @@
         "gunshot",
         "punchChest",
         "knife"
+      ]
+    },
+    {
+      "bossId": 16,
+      "bossName": "Дюбель",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "knife",
+        "gunshot",
+        "poison",
+        "gunshot",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "gunshot",
+        "poison",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "kneeEar"
+      ]
+    },
+    {
+      "bossId": 21,
+      "bossName": "Бандяк",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "poison",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "gunshot",
+        "knife",
+        "gunshot",
+        "poison",
+        "punchChest",
+        "pokeEyes",
+        "knife",
+        "poison"
       ]
     },
     {
