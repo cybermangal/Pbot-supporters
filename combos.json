@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-05",
-  "updatedAt": "2026-12-05T11:10:17.430Z",
+  "updatedAt": "2026-12-05T19:30:37.888Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -116,6 +116,27 @@
         "knife",
         "punchChest",
         "poison"
+      ]
+    },
+    {
+      "bossId": 25,
+      "bossName": "Пресс",
+      "comboMode": "pacansky",
+      "sequence": [
+        "poison",
+        "pokeEyes",
+        "gunshot",
+        "knife",
+        "poison",
+        "gunshot",
+        "punchChest",
+        "knife",
+        "pokeEyes",
+        "gunshot",
+        "pokeEyes",
+        "knife",
+        "pokeEyes",
+        "kneeEar"
       ]
     }
   ]
