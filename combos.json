@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-17",
-  "updatedAt": "2026-12-17T10:32:01.219Z",
+  "updatedAt": "2026-12-17T16:57:43.169Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -28,6 +28,45 @@
         "punchChest",
         "gunshot",
         "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "knife",
+        "punchChest",
+        "poison",
+        "punchChest",
+        "pokeEyes",
+        "punchChest",
+        "poison",
+        "gunshot",
+        "pokeEyes",
+        "poison",
+        "punchChest",
+        "pokeEyes",
+        "knife",
+        "poison",
+        "gunshot"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "pacansky",
+      "sequence": [
+        "poison",
+        "kneeEar",
+        "pokeEyes",
+        "gunshot",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls"
       ]
     },
     {
@@ -119,6 +158,23 @@
       ]
     },
     {
+      "bossId": 15,
+      "bossName": "Борзов",
+      "comboMode": "pacansky",
+      "sequence": [
+        "kickBalls",
+        "knife",
+        "gunshot",
+        "poison",
+        "knife",
+        "kneeEar",
+        "pokeEyes",
+        "poison",
+        "kneeEar",
+        "knife"
+      ]
+    },
+    {
       "bossId": 21,
       "bossName": "Бандяк",
       "comboMode": "avtoritetny",
@@ -148,6 +204,27 @@
         "punchChest",
         "pokeEyes",
         "gunshot"
+      ]
+    },
+    {
+      "bossId": 21,
+      "bossName": "Бандяк",
+      "comboMode": "pacansky",
+      "sequence": [
+        "pokeEyes",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "poison",
+        "pokeEyes",
+        "poison",
+        "punchChest",
+        "kneeEar",
+        "gunshot",
+        "knife",
+        "punchChest",
+        "poison",
+        "punchChest"
       ]
     }
   ]
