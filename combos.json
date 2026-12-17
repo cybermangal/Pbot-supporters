@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-17",
-  "updatedAt": "2026-12-16T22:47:00.502Z",
+  "updatedAt": "2026-12-17T03:31:37.939Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -50,6 +50,15 @@
         "punchChest",
         "knife",
         "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 13,
+      "bossName": "Паленый",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "kneeEar"
       ]
     },
     {
