@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-18",
-  "updatedAt": "2026-12-18T07:11:51.048Z",
+  "updatedAt": "2026-12-18T19:16:20.709Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -28,6 +28,23 @@
         "pokeEyes",
         "punchChest",
         "kickBalls"
+      ]
+    },
+    {
+      "bossId": 5,
+      "bossName": "Шайба",
+      "comboMode": "pacansky",
+      "sequence": [
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "kickBalls",
+        "punchChest",
+        "pokeEyes",
+        "punchChest"
       ]
     },
     {
@@ -118,6 +135,20 @@
         "kneeEar",
         "punchChest",
         "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 10,
+      "bossName": "Циклоп",
+      "comboMode": "pacansky",
+      "sequence": [
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls"
       ]
     },
     {
@@ -331,6 +362,59 @@
         "punchChest",
         "pokeEyes",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 25,
+      "bossName": "Пресс",
+      "comboMode": "pacansky",
+      "sequence": [
+        "punchChest",
+        "knife",
+        "kneeEar",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "punchChest",
+        "knife",
+        "gunshot",
+        "poison",
+        "kneeEar",
+        "gunshot",
+        "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 35,
+      "bossName": "Жульбаны",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kneeEar",
+        "pokeEyes",
+        "gunshot",
+        "knife",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "knife",
+        "kickBalls",
+        "punchChest",
+        "poison",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "gunshot",
+        "pokeEyes",
+        "gunshot",
+        "poison",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar",
+        "knife"
       ]
     }
   ]
