@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-19",
-  "updatedAt": "2026-12-18T23:04:06.989Z",
+  "updatedAt": "2026-12-19T09:38:39.814Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -70,6 +70,52 @@
       ]
     },
     {
+      "bossId": 10,
+      "bossName": "Циклоп",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "kneeEar",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "kneeEar"
+      ]
+    },
+    {
+      "bossId": 13,
+      "bossName": "Паленый",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "knife",
+        "kickBalls",
+        "pokeEyes",
+        "poison",
+        "punchChest",
+        "pokeEyes",
+        "poison",
+        "kickBalls",
+        "gunshot",
+        "pokeEyes",
+        "kneeEar",
+        "pokeEyes",
+        "poison",
+        "pokeEyes",
+        "poison",
+        "kneeEar",
+        "gunshot"
+      ]
+    },
+    {
       "bossId": 13,
       "bossName": "Паленый",
       "comboMode": "pacansky",
@@ -84,6 +130,32 @@
         "punchChest",
         "knife",
         "gunshot"
+      ]
+    },
+    {
+      "bossId": 15,
+      "bossName": "Борзов",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "punchChest",
+        "gunshot",
+        "poison",
+        "gunshot",
+        "kneeEar",
+        "gunshot",
+        "kneeEar",
+        "poison",
+        "kickBalls",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest"
       ]
     },
     {
