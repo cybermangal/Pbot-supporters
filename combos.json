@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-20",
-  "updatedAt": "2026-12-20T07:05:00.121Z",
+  "updatedAt": "2026-12-20T13:46:55.376Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -79,6 +79,23 @@
         "pokeEyes",
         "punchChest",
         "pokeEyes",
+        "kickBalls"
+      ]
+    },
+    {
+      "bossId": 8,
+      "bossName": "Хирург",
+      "comboMode": "pacansky",
+      "sequence": [
+        "kneeEar",
+        "punchChest",
+        "kneeEar",
+        "kickBalls",
+        "pokeEyes",
+        "knife",
+        "kneeEar",
+        "punchChest",
+        "poison",
         "kickBalls"
       ]
     },
