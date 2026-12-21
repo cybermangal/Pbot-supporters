@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-21",
-  "updatedAt": "2026-12-20T22:48:15.273Z",
+  "updatedAt": "2026-12-21T02:38:44.858Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -80,6 +80,31 @@
         "gunshot",
         "knife",
         "poison"
+      ]
+    },
+    {
+      "bossId": 13,
+      "bossName": "Паленый",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "punchChest",
+        "pokeEyes",
+        "kneeEar",
+        "knife",
+        "poison",
+        "kickBalls",
+        "poison",
+        "knife",
+        "kneeEar",
+        "kickBalls",
+        "pokeEyes",
+        "kneeEar",
+        "pokeEyes",
+        "poison",
+        "punchChest",
+        "poison",
+        "pokeEyes",
+        "gunshot"
       ]
     }
   ]
