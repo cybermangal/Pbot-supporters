@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-23",
-  "updatedAt": "2026-12-22T22:26:19.775Z",
+  "updatedAt": "2026-12-23T02:54:40.273Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -52,6 +52,58 @@
         "gunshot",
         "pokeEyes",
         "poison",
+        "kickBalls",
+        "gunshot"
+      ]
+    },
+    {
+      "bossId": 15,
+      "bossName": "Борзов",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "pokeEyes",
+        "knife",
+        "gunshot",
+        "poison",
+        "kickBalls",
+        "poison",
+        "knife",
+        "punchChest",
+        "kneeEar",
+        "poison",
+        "gunshot",
+        "kickBalls",
+        "punchChest",
+        "pokeEyes",
+        "gunshot",
+        "kneeEar",
+        "gunshot",
+        "kneeEar",
+        "gunshot"
+      ]
+    },
+    {
+      "bossId": 16,
+      "bossName": "Дюбель",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "kneeEar",
+        "knife",
+        "punchChest",
+        "gunshot",
+        "kneeEar",
+        "poison",
+        "kneeEar",
+        "kickBalls",
+        "knife",
+        "punchChest",
+        "kickBalls",
+        "poison",
+        "pokeEyes",
+        "knife",
         "kickBalls",
         "gunshot"
       ]
