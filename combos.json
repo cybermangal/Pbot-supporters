@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-24",
-  "updatedAt": "2026-12-24T03:41:44.168Z",
+  "updatedAt": "2026-12-24T11:56:39.485Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -54,6 +54,28 @@
         "knife",
         "gunshot",
         "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "poison",
+        "kickBalls",
+        "gunshot",
+        "knife",
+        "pokeEyes",
+        "knife",
+        "poison",
+        "kneeEar",
+        "poison",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "knife",
+        "gunshot"
       ]
     },
     {
@@ -124,6 +146,31 @@
         "kneeEar",
         "punchChest",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 13,
+      "bossName": "Паленый",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "poison",
+        "kneeEar",
+        "poison",
+        "kickBalls",
+        "pokeEyes",
+        "kneeEar",
+        "knife",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "gunshot",
+        "knife",
+        "gunshot",
+        "punchChest",
+        "poison"
       ]
     },
     {
@@ -240,6 +287,38 @@
         "knife",
         "kneeEar",
         "knife"
+      ]
+    },
+    {
+      "bossId": 35,
+      "bossName": "Жульбаны",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "gunshot",
+        "kickBalls",
+        "gunshot",
+        "poison",
+        "gunshot",
+        "kickBalls",
+        "poison",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "gunshot",
+        "knife",
+        "kickBalls",
+        "poison",
+        "gunshot",
+        "knife",
+        "gunshot",
+        "poison",
+        "kneeEar",
+        "poison",
+        "kneeEar",
+        "punchChest",
+        "kneeEar",
+        "poison",
+        "punchChest"
       ]
     }
   ]
