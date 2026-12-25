@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-25",
-  "updatedAt": "2026-12-25T15:11:06.484Z",
+  "updatedAt": "2026-12-25T20:52:15.781Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -295,6 +295,38 @@
         "kickBalls",
         "knife",
         "punchChest"
+      ]
+    },
+    {
+      "bossId": 35,
+      "bossName": "Жульбаны",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
+        "poison",
+        "gunshot",
+        "kickBalls",
+        "poison",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "knife",
+        "gunshot",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "knife",
+        "kickBalls",
+        "kneeEar",
+        "kickBalls",
+        "punchChest",
+        "poison",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar"
       ]
     }
   ]
