@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-25",
-  "updatedAt": "2026-12-25T06:57:00.629Z",
+  "updatedAt": "2026-12-25T15:11:06.484Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -57,6 +57,23 @@
       ]
     },
     {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "pacansky",
+      "sequence": [
+        "gunshot",
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
+        "gunshot",
+        "kneeEar",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "gunshot"
+      ]
+    },
+    {
       "bossId": 8,
       "bossName": "Хирург",
       "comboMode": "avtoritetny",
@@ -97,6 +114,44 @@
         "poison",
         "punchChest",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 12,
+      "bossName": "Бес",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kneeEar",
+        "pokeEyes",
+        "kneeEar",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 12,
+      "bossName": "Бес",
+      "comboMode": "pacansky",
+      "sequence": [
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar",
+        "kickBalls",
+        "punchChest"
       ]
     },
     {
@@ -191,6 +246,23 @@
         "kneeEar",
         "pokeEyes",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 16,
+      "bossName": "Дюбель",
+      "comboMode": "pacansky",
+      "sequence": [
+        "knife",
+        "poison",
+        "kneeEar",
+        "knife",
+        "punchChest",
+        "poison",
+        "kneeEar",
+        "knife",
+        "kickBalls",
+        "poison"
       ]
     },
     {
