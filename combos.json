@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-26",
-  "updatedAt": "2026-12-26T01:45:06.917Z",
+  "updatedAt": "2026-12-26T09:02:42.502Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -153,6 +153,38 @@
         "gunshot",
         "pokeEyes",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 21,
+      "bossName": "Бандяк",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "kneeEar",
+        "knife",
+        "pokeEyes",
+        "gunshot",
+        "poison",
+        "gunshot",
+        "poison",
+        "pokeEyes",
+        "gunshot",
+        "kneeEar",
+        "pokeEyes",
+        "poison",
+        "kneeEar",
+        "punchChest",
+        "poison",
+        "kickBalls",
+        "gunshot",
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls",
+        "gunshot",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest"
       ]
     },
     {
