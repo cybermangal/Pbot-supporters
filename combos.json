@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-27",
-  "updatedAt": "2026-12-27T06:31:53.776Z",
+  "updatedAt": "2026-12-27T13:57:36.764Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -27,6 +27,58 @@
         "kneeEar",
         "punchChest",
         "pokeEyes",
+        "punchChest"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "gunshot",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "kneeEar"
+      ]
+    },
+    {
+      "bossId": 8,
+      "bossName": "Хирург",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kneeEar",
+        "poison",
+        "gunshot",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "poison",
+        "gunshot",
+        "knife",
+        "kneeEar",
+        "kickBalls",
+        "kneeEar",
+        "poison",
+        "kneeEar",
+        "gunshot",
+        "kickBalls",
+        "kneeEar",
         "punchChest"
       ]
     },
@@ -69,6 +121,58 @@
         "punchChest",
         "kneeEar",
         "knife"
+      ]
+    },
+    {
+      "bossId": 15,
+      "bossName": "Борзов",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "gunshot",
+        "knife",
+        "punchChest",
+        "gunshot",
+        "knife",
+        "pokeEyes",
+        "knife",
+        "punchChest",
+        "gunshot",
+        "kickBalls",
+        "gunshot",
+        "poison",
+        "knife",
+        "poison",
+        "pokeEyes",
+        "poison",
+        "punchChest",
+        "kickBalls",
+        "gunshot"
+      ]
+    },
+    {
+      "bossId": 16,
+      "bossName": "Дюбель",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "poison",
+        "kneeEar",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "poison",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "gunshot",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "gunshot"
       ]
     },
     {
