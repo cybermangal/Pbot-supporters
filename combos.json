@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-28",
-  "updatedAt": "2026-12-28T03:18:05.175Z",
+  "updatedAt": "2026-12-28T12:25:10.807Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -27,6 +27,23 @@
         "kneeEar",
         "kickBalls",
         "pokeEyes",
+        "punchChest"
+      ]
+    },
+    {
+      "bossId": 5,
+      "bossName": "Шайба",
+      "comboMode": "pacansky",
+      "sequence": [
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "kneeEar",
         "punchChest"
       ]
     },
@@ -83,6 +100,23 @@
       ]
     },
     {
+      "bossId": 8,
+      "bossName": "Хирург",
+      "comboMode": "pacansky",
+      "sequence": [
+        "knife",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "gunshot",
+        "kickBalls",
+        "knife",
+        "punchChest",
+        "knife"
+      ]
+    },
+    {
       "bossId": 10,
       "bossName": "Циклоп",
       "comboMode": "avtoritetny",
@@ -116,6 +150,20 @@
         "kickBalls",
         "punchChest",
         "pokeEyes",
+        "kneeEar"
+      ]
+    },
+    {
+      "bossId": 10,
+      "bossName": "Циклоп",
+      "comboMode": "pacansky",
+      "sequence": [
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
         "kneeEar"
       ]
     },
