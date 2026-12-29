@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-29",
-  "updatedAt": "2026-12-28T22:58:11.903Z",
+  "updatedAt": "2026-12-29T04:56:49.195Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -97,6 +97,27 @@
         "gunshot",
         "poison",
         "kickBalls"
+      ]
+    },
+    {
+      "bossId": 10,
+      "bossName": "Циклоп",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "punchChest",
+        "kickBalls",
+        "kneeEar",
+        "punchChest",
+        "kickBalls",
+        "punchChest"
       ]
     },
     {
