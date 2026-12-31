@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-31",
-  "updatedAt": "2026-12-31T00:00:21.868Z",
+  "updatedAt": "2026-12-31T07:19:08.167Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -57,6 +57,28 @@
       ]
     },
     {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "pokeEyes",
+        "kickBalls",
+        "punchChest",
+        "knife",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "kneeEar",
+        "punchChest",
+        "pokeEyes",
+        "knife",
+        "gunshot",
+        "kickBalls"
+      ]
+    },
+    {
       "bossId": 8,
       "bossName": "Хирург",
       "comboMode": "avtoritetny",
@@ -83,6 +105,28 @@
       ]
     },
     {
+      "bossId": 8,
+      "bossName": "Хирург",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "knife",
+        "gunshot",
+        "kneeEar",
+        "poison",
+        "kneeEar",
+        "poison",
+        "kickBalls",
+        "knife",
+        "kickBalls",
+        "pokeEyes",
+        "kickBalls",
+        "poison",
+        "kneeEar",
+        "punchChest",
+        "kneeEar"
+      ]
+    },
+    {
       "bossId": 10,
       "bossName": "Циклоп",
       "comboMode": "avtoritetny",
@@ -99,6 +143,25 @@
         "punchChest",
         "kneeEar",
         "pokeEyes",
+        "kneeEar",
+        "pokeEyes"
+      ]
+    },
+    {
+      "bossId": 12,
+      "bossName": "Бес",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
         "kneeEar",
         "pokeEyes"
       ]
@@ -148,6 +211,27 @@
         "gunshot",
         "knife",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 16,
+      "bossName": "Дюбель",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "knife",
+        "pokeEyes",
+        "gunshot",
+        "kneeEar",
+        "poison",
+        "knife",
+        "kneeEar",
+        "kickBalls",
+        "kneeEar",
+        "knife",
+        "poison",
+        "kickBalls",
+        "knife",
+        "pokeEyes"
       ]
     },
     {
@@ -212,6 +296,31 @@
         "kneeEar",
         "gunshot",
         "knife"
+      ]
+    },
+    {
+      "bossId": 25,
+      "bossName": "Пресс",
+      "comboMode": "blotnoy",
+      "sequence": [
+        "pokeEyes",
+        "punchChest",
+        "kneeEar",
+        "knife",
+        "pokeEyes",
+        "poison",
+        "pokeEyes",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "gunshot",
+        "kickBalls",
+        "punchChest",
+        "gunshot",
+        "kickBalls",
+        "poison",
+        "gunshot",
+        "punchChest"
       ]
     }
   ]
