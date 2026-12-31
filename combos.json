@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2026-12-31",
-  "updatedAt": "2026-12-31T07:19:08.167Z",
+  "updatedAt": "2026-12-31T15:46:15.225Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -211,6 +211,32 @@
         "gunshot",
         "knife",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 16,
+      "bossName": "Дюбель",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "knife",
+        "poison",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "punchChest",
+        "poison",
+        "kneeEar",
+        "kickBalls",
+        "gunshot",
+        "kickBalls",
+        "pokeEyes",
+        "knife",
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "kickBalls"
       ]
     },
     {
