@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2027-01-01",
-  "updatedAt": "2026-12-31T22:11:52.254Z",
+  "updatedAt": "2027-01-01T11:50:14.813Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -27,6 +27,32 @@
         "kickBalls",
         "kneeEar",
         "punchChest",
+        "kneeEar"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "kneeEar",
+        "pokeEyes",
+        "kneeEar",
+        "poison",
+        "punchChest",
+        "knife",
+        "punchChest",
+        "kickBalls",
+        "poison",
+        "kneeEar",
+        "kickBalls",
+        "pokeEyes",
+        "punchChest",
+        "knife",
+        "kickBalls",
+        "punchChest",
+        "kickBalls",
         "kneeEar"
       ]
     },
