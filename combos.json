@@ -1,7 +1,7 @@
 {
   "version": 1,
   "mskDate": "2027-01-02",
-  "updatedAt": "2027-01-02T01:38:44.788Z",
+  "updatedAt": "2027-01-02T09:35:51.974Z",
   "dateBasis": "message-date-msk",
   "combos": [
     {
@@ -28,6 +28,79 @@
         "kneeEar",
         "pokeEyes",
         "kickBalls"
+      ]
+    },
+    {
+      "bossId": 6,
+      "bossName": "Бурят",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "gunshot",
+        "poison",
+        "punchChest",
+        "poison",
+        "pokeEyes",
+        "kneeEar",
+        "poison",
+        "kneeEar",
+        "kickBalls",
+        "gunshot",
+        "punchChest",
+        "gunshot",
+        "poison",
+        "punchChest",
+        "knife",
+        "kickBalls",
+        "poison",
+        "knife",
+        "kneeEar"
+      ]
+    },
+    {
+      "bossId": 8,
+      "bossName": "Хирург",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "pokeEyes",
+        "knife",
+        "gunshot",
+        "poison",
+        "kneeEar",
+        "punchChest",
+        "gunshot",
+        "knife",
+        "gunshot",
+        "kickBalls",
+        "knife",
+        "punchChest",
+        "knife",
+        "kickBalls",
+        "pokeEyes",
+        "knife",
+        "kneeEar",
+        "gunshot",
+        "kickBalls"
+      ]
+    },
+    {
+      "bossId": 10,
+      "bossName": "Циклоп",
+      "comboMode": "avtoritetny",
+      "sequence": [
+        "kickBalls",
+        "punchChest",
+        "pokeEyes",
+        "punchChest",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "kickBalls",
+        "punchChest",
+        "kneeEar",
+        "pokeEyes",
+        "kickBalls",
+        "kneeEar",
+        "punchChest"
       ]
     },
     {
@@ -177,6 +250,27 @@
         "pokeEyes",
         "poison",
         "kneeEar"
+      ]
+    },
+    {
+      "bossId": 21,
+      "bossName": "Бандяк",
+      "comboMode": "pacansky",
+      "sequence": [
+        "punchChest",
+        "knife",
+        "kneeEar",
+        "kickBalls",
+        "gunshot",
+        "poison",
+        "gunshot",
+        "pokeEyes",
+        "kneeEar",
+        "punchChest",
+        "gunshot",
+        "punchChest",
+        "kickBalls",
+        "knife"
       ]
     },
     {
